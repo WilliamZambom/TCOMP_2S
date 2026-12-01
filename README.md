@@ -1,4 +1,4 @@
-# Máquina Norma
+## Trabalho 2B - Teoria Da Computação 
 
 **Disciplina:** Teoria da Computação
 **Turma:** CC5M
